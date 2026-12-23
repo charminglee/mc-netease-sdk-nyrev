@@ -282,6 +282,13 @@ class GameComponentClient(BaseComponent):
         """
         pass
 
+    def CanSeeNew(self, fromId, targetId, viewRange=8.0, onlySolid=True, fov=None):
+        # type: (str, str, float, bool, float | None) -> bool
+        """
+        判断起始对象是否可看见目标对象,由引擎自动判定视野,基于对象的Head位置判断
+        """
+        pass
+
     def GetPistonMaxInteractionCount(self):
         # type: () -> int
         """

@@ -2,7 +2,7 @@
 
 
 from mod.common.system.baseSystem import BaseSystem
-from typing import Tuple
+from typing import Tuple, List
 
 
 class ClientSystem(BaseSystem):
@@ -63,6 +63,20 @@ class ClientSystem(BaseSystem):
         # type: (str) -> None
         """
         销毁客户端实体
+        """
+        pass
+
+    def GetClientEntityRenderVisible(self, entityId):
+        # type: (str) -> bool | None
+        """
+        获取客户端实体在最近一帧渲染收集期的可见性
+        """
+        pass
+
+    def GetClientEntityRenderVisibleBulk(self, entityIds):
+        # type: (List[str]) -> dict | None
+        """
+        批量获取客户端实体在最近一帧渲染收集期的可见性
         """
         pass
 

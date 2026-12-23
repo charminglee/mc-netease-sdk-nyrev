@@ -31,6 +31,7 @@ from mod.client.component.biomeCompClient import BiomeCompClient
 from mod.client.component.neteaseShopCompClient import NeteaseShopCompClient
 from mod.client.component.blockCompClient import BlockCompClient
 from mod.client.component.blockInfoCompClient import BlockInfoComponentClient
+from mod.client.component.blockStateCompClient import BlockStateComponentClient
 from mod.client.component.engineEffectBindControlComp import EngineEffectBindControlComp
 from mod.client.component.recipeCompClient import RecipeCompClient
 from mod.client.component.blockUseEventWhiteListCompClient import BlockUseEventWhiteListComponentClient
@@ -131,6 +132,13 @@ class EngineCompFactoryClient(object):
         # type: (str | int) -> BlockInfoComponentClient
         """
         创建blockInfo组件
+        """
+        pass
+
+    def CreateBlockState(self, entityId):
+        # type: (str | int) -> BlockStateComponentClient
+        """
+        创建blockState组件
         """
         pass
 

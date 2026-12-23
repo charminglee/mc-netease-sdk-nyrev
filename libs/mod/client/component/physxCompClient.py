@@ -9,6 +9,27 @@ from typing import Tuple
 
 
 class PhysxComponentClient(BaseComponent):
+    def SetClientVisualSmoothing(self, enable=False, params=None):
+        # type: (bool, dict | None) -> bool
+        """
+        供自定义 PhysX 刚体使用。在本客户端开启或关闭该实体的视觉平滑，默认关闭，仅客户端可调用。只影响显示姿态，不改变刚体模拟、碰撞、逻辑位置或服务器同步频率；不会自动配置服务端SetRemoteVisualSync。
+        """
+        pass
+
+    def GetClientVisualSmoothingState(self):
+        # type: () -> Dict[str, Any]
+        """
+        查询自定义 PhysX 刚体在本客户端的视觉接管配置和按查询时刻计算的插值状态；不会开启平滑或推进回放
+        """
+        pass
+
+    def GetPlayerSurfaceFriction(self):
+        # type: () -> Tuple[bool, float, float]
+        """
+        读取服务端自动同步到客户端的玩家表面联动配置
+        """
+        pass
+
     def GetLinearVelocity(self):
         # type: () -> Tuple[float, float, float]
         """

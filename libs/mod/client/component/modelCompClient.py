@@ -119,10 +119,10 @@ class ModelComponentClient(BaseComponent):
         """
         pass
 
-    def ResetSkin(self, isSteve=True):
-        # type: (bool) -> bool
+    def ResetSkin(self, isSteve=True, immediateRefresh=True, lockDressingRoom=False):
+        # type: (bool, bool, bool) -> bool
         """
-        还原默认皮肤
+        还原默认皮肤或恢复玩家穿戴的官方皮肤
         """
         pass
 
@@ -210,6 +210,20 @@ class ModelComponentClient(BaseComponent):
         """
         pass
 
+    def SetFreezeAnimation(self, modelId, freeze):
+        # type: (int, bool) -> bool
+        """
+        冻结或解冻骨骼模型动画，冻结后模型保持当前姿态渲染，挂点更新与宿主移动跟随不受影响
+        """
+        pass
+
+    def GetFreezeAnimation(self, modelId):
+        # type: (int) -> bool
+        """
+        获取模型动画是否被冻结
+        """
+        pass
+
     def SetFreeModelBoundingBox(self, modelId, min, max):
         # type: (int, Tuple[float, float, float], Tuple[float, float, float]) -> bool
         """
@@ -277,6 +291,20 @@ class ModelComponentClient(BaseComponent):
         # type: (int, bool) -> bool
         """
         设置使用骨骼模型后切换至第一人称时是否显示手部模型。需要先为骨骼模型定义arm_model，arm_model的定义可参考demo示例-AwesomeMod中的resourcePack/models/netease_models.json中的大天狗模型定义
+        """
+        pass
+
+    def ModifyMaterialUniforms(self, modelId, uniforms):
+        # type: (int, dict) -> bool
+        """
+        按名称设置当前骨骼模型实例的材质反射uniform，不影响共享材质的其他模型。
+        """
+        pass
+
+    def ClearMaterialUniforms(self, modelId):
+        # type: (int) -> bool
+        """
+        清除当前骨骼模型实例的全部反射uniform覆盖，恢复材质默认值。
         """
         pass
 

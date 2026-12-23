@@ -5,7 +5,7 @@
 #  ⠀
 #   Author: Nuoyan <https://github.com/charminglee>
 #   Email : 1279735247@qq.com
-#   Date  : 2026-9-24
+#   Date  : 2026-12-23
 #  ⠀
 # =================================================
 
@@ -22,7 +22,7 @@ except:
         LONG_DESCR = "Netease ModSDK completion library revised version by Nuoyan.\nSee https://github.com/charminglee/mc-netease-sdk-nyrev"
 
 
-MODSDK_VER = "3.10.0.81447"
+MODSDK_VER = "3.11.0.86341"
 LIB_ROOT = "libs"
 
 

@@ -21,6 +21,20 @@ class ActorRenderCompClient(BaseComponent):
         """
         pass
 
+    def SetFreezeAnimation(self, freeze):
+        # type: (bool) -> bool
+        """
+        冻结或解冻实体动画，冻结后模型保持当前姿态渲染，适用于静态装饰、远处实体等无需动画的场景
+        """
+        pass
+
+    def GetFreezeAnimation(self):
+        # type: () -> bool
+        """
+        获取实体动画是否被冻结
+        """
+        pass
+
     def AddPlayerRenderMaterial(self, materialKey, materialName):
         # type: (str, str) -> bool
         """

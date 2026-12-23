@@ -19,8 +19,8 @@ class AudioCustomComponentClient(object):
         """
         pass
 
-    def PlayCustomMusic(self, name, pos=(0, 0, 0), volume=1, pitch=1, loop=False, entityId=None):
-        # type: (str, Tuple[float, float, float], float, float, bool, str | None) -> str
+    def PlayCustomMusic(self, name, pos=(0, 0, 0), volume=1, pitch=1, loop=False, entityId=None, fadeIn=0.0, fadeOut=0.0, loopFadeCount=0):
+        # type: (str, Tuple[float, float, float], float, float, bool, str | None, float, float, int) -> str
         """
         播放场景音效，包括原版音效及自定义音效
         """
